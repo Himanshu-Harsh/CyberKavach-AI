@@ -1,0 +1,16 @@
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+node_modules/
+dist/
+frontend/build/
+data/
+evidence/
+forensic_outputs/
+certs/
+*.pem
+*.key
+
